@@ -35,7 +35,7 @@ const validBody = {
   name: 'سارا محمدی',
   contact: 'sara@example.com',
   serviceType: 'web-development',
-  description: 'برای فروشگاهم یک وب‌سایت فروشگاهی مدرن می‌خواهم با پنل مدیریت فارسی.',
+  description: 'برای فروشگاهم یک وب‌سایت فروشگاهی مدرن می‌خواهم با پنل مدیریت پارسی.',
   budget: '50m-150m',
   timeline: '1-month',
   website: '',
@@ -109,7 +109,7 @@ let firstId = null;
 }
 {
   const r = await call(srWorker, srEnv, 'GET', '/api/admin');
-  check('صفحه ادمین /api/admin → HTML فارسی', r.status === 200 && (r.headers.get('content-type') || '').includes('text/html') && r.text.includes('dir="rtl"') && r.text.includes('پنل درخواست‌ها'));
+  check('صفحه ادمین /api/admin → HTML پارسی', r.status === 200 && (r.headers.get('content-type') || '').includes('text/html') && r.text.includes('dir="rtl"') && r.text.includes('پنل درخواست‌ها'));
   const pre = await call(srWorker, srEnv, 'OPTIONS', '/api/service-requests');
   check('CORS preflight → 204 با مبدأ مجاز', pre.status === 204 && pre.headers.get('access-control-allow-origin') === 'https://mehrdadseif.ir');
   const store = await call(srWorker, srEnv, 'OPTIONS', '/api/service-requests', { headers: { Origin: 'https://store.mehrdadseif.ir' } });
@@ -126,7 +126,7 @@ const rmEnv = { DB: new MockD1(), ADMIN_PASSWORD_HASH: sha256(ADMIN_PW), USE_AI:
 }
 {
   const r = await call(rmWorker, rmEnv, 'POST', '/api/chat', { body: { message: 'قیمت نصب ریسپانس چقدر است؟', lang: 'fa' } });
-  check('چت فارسیِ منطبق → پاسخ از پایگاه دانش (۲۴۹ دلار)', r.status === 200 && r.data?.matched === true && (r.data.answer.includes('۲۴۹') || r.data.answer.includes('249')), JSON.stringify(r.data));
+  check('چت پارسیِ منطبق → پاسخ از پایگاه دانش (۲۴۹ دلار)', r.status === 200 && r.data?.matched === true && (r.data.answer.includes('۲۴۹') || r.data.answer.includes('249')), JSON.stringify(r.data));
   check('پاسخ منطبق CTA دارد', !!r.data?.cta?.url);
 }
 {

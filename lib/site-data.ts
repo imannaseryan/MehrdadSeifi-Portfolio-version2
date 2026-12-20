@@ -559,7 +559,7 @@ export const products: Product[] = [
       {
         question: { fa: "آیا وب‌سایت دوزبانه هم ساخته می‌شود؟", en: "Can the website be bilingual?" },
         answer: {
-          fa: "بله؛ سایت‌های فارسی/انگلیسی با پشتیبانی RTL و LTR قابل ساخت‌اند — همین سایت نمونهٔ آن است.",
+          fa: "بله؛ سایت‌های پارسی/انگلیسی با پشتیبانی RTL و LTR قابل ساخت‌اند — همین سایت نمونهٔ آن است.",
           en: "Yes — Persian/English sites with RTL and LTR support can be built; this very site is an example.",
         },
       },
@@ -1067,7 +1067,7 @@ export const siteFaqs: FaqItem[] = [
   {
     question: { fa: "آیا با مشتری خارج از ایران هم کار می‌کنید؟", en: "Do you work with clients outside Iran?" },
     answer: {
-      fa: "بله؛ همکاری به‌صورت ریموت انجام می‌شود و سایت‌ها و محصولات دوزبانه (فارسی/انگلیسی) ساخته می‌شوند. درخواست خود را از فرم «دریافت خدمت» ثبت کنید.",
+      fa: "بله؛ همکاری به‌صورت ریموت انجام می‌شود و سایت‌ها و محصولات دوزبانه (پارسی/انگلیسی) ساخته می‌شوند. درخواست خود را از فرم «دریافت خدمت» ثبت کنید.",
       en: "Yes — work is done remotely, and bilingual (Persian/English) sites and products are built. Submit your request via the service-request form.",
     },
   },

@@ -2,7 +2,7 @@
 // POST /api/service-requests   ثبت درخواست خدمات
 // GET  /api/admin/requests     لیست درخواست‌ها (ادمین)
 // PATCH /api/admin/requests/:id تغییر وضعیت (ادمین)
-// GET  /admin                  پنل ادمین فارسی (Liquid Glass)
+// GET  /admin                  پنل ادمین پارسی (Liquid Glass)
 // GET  /health                 سلامت سرویس
 //
 // بایندینگ لازم: DB (D1). متغیرها و سکرت‌ها در README-FA.md آمده‌اند.
@@ -299,7 +299,7 @@ export default {
   },
 };
 
-// ---------- پنل ادمین (Liquid Glass، فارسی، راست‌چین) ----------
+// ---------- پنل ادمین (Liquid Glass، پارسی، راست‌چین) ----------
 const ADMIN_HTML = `<!DOCTYPE html>
 <html lang="fa" dir="rtl">
 <head>

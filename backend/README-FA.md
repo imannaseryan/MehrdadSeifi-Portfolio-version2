@@ -4,7 +4,7 @@
 
 | ورکر | کار | نشانی |
 |---|---|---|
-| `mehrdad-service-request` | ثبت درخواست خدمات + پنل ادمین فارسی | `mehrdadseif.ir/api/*` — پنل: `/api/admin` |
+| `mehrdad-service-request` | ثبت درخواست خدمات + پنل ادمین پارسی | `mehrdadseif.ir/api/*` — پنل: `/api/admin` |
 | `mehrdad-response` | پاسخ‌گوی پشتیبانی (فقط از پایگاه دانش) + ویجت چت | `response.mehrdadseif.ir` — ویجت: `/widget.js` |
 
 هر دو ورکر روی `workers.dev` هم فعال می‌مانند تا قبل از بستن روت/دامنه تست شوند.
@@ -64,21 +64,21 @@ NEXT_PUBLIC_RESPONSE_WIDGET_URL=https://response.mehrdadseif.ir/widget.js
 - `POST /api/service-requests` — بدنه: `name`، `contact` (ایمیل/تلفن/آیدی تلگرام)، `serviceType`، `description` و اختیاری `budget`، `timeline`، فیلد تله `website` (باید خالی بماند). پاسخ: `{ok:true, code:"MS-XXXXXX"}` با وضعیت ۲۰۱.
 - `GET /api/admin/requests?status=&q=&limit=&offset=` — هدر `x-admin-password`.
 - `PATCH /api/admin/requests/:id` — بدنه `{status: new|in-progress|done|rejected}`.
-- `GET /api/admin` — پنل ادمین فارسی (Liquid Glass).
+- `GET /api/admin` — پنل ادمین پارسی (Liquid Glass).
 - `GET /api/health`
 
 مقادیر مجاز: `serviceType`: ‏`web-development, ui-ux, digital-product, web3-blockchain, ai-automation, backend, response-install, consulting, other` — `budget`: ‏`lt-50m, 50m-150m, 150m-500m, gt-500m, unsure` — `timeline`: ‏`asap, 1-month, 1-3-months, flexible`.
 
 ### ریسپانس
 - `POST /api/chat` — بدنه `{message, lang?}`؛ پاسخ `{ok, answer, matched, cta, links, suggestions}`. اگر پاسخ در پایگاه دانش نباشد: «پاسخ دقیق این سؤال را نمی‌دانم» + دکمه ثبت درخواست.
-- `GET /widget.js` — ویجت چت شیشه‌ای فارسی/انگلیسی.
+- `GET /widget.js` — ویجت چت شیشه‌ای پارسی/انگلیسی.
 - `POST /api/admin/kb` — هدر `x-admin-password`؛ بدنه `{entries:[...]}` یا `{reset:true}` برای بازگشت به نسخه جاسازی‌شده.
 - `GET /api/admin/kb` — منبع و تعداد مدخل‌های KB.
 - `GET /health`
 
 ## پایگاه دانش
 
-منبع اصلی `response-mehrdad/kb-seed.json` است (۴۳ مدخل فارسی/انگلیسی: خدمات، محصولات، پلن‌های ریسپانس، فرایند، تماس).
+منبع اصلی `response-mehrdad/kb-seed.json` است (۴۳ مدخل پارسی/انگلیسی: خدمات، محصولات، پلن‌های ریسپانس، فرایند، تماس).
 بعد از هر ویرایش:
 
 ```bash

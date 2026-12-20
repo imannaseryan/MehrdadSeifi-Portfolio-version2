@@ -61,7 +61,7 @@ export default function ArticlesFaPage() {
                   <Link href={href}>{a.title.fa}</Link>
                 </h3>
                 {a.description ? <p>{a.description.fa}</p> : null}
-                {!a.hasFa ? <p>نسخهٔ فارسی این مقاله در راه است؛ فعلاً نسخهٔ انگلیسی را بخوانید.</p> : null}
+                {!a.hasFa ? <p>نسخهٔ پارسی این مقاله در راه است؛ فعلاً نسخهٔ انگلیسی را بخوانید.</p> : null}
                 <Link className="text-link" href={href}>
                   خواندن مقاله ←
                 </Link>

@@ -157,7 +157,7 @@ export default function ServiceRequestForm({
             onClick={() => setLang("fa")}
             aria-pressed={fa}
           >
-            فارسی
+            پارسی
           </button>
           <button
             type="button"
