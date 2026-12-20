@@ -1,0 +1,47 @@
+# Mehrdad Seifi — Senior Blockchain & Full-Stack Engineer
+
+> Personal portfolio and service site of Mehrdad Seifi (مهرداد سیفی), a Senior Blockchain & Full-Stack Engineer building Web3, full-stack and AI-powered systems since 2018. Services: web development (Next.js/React), UI/UX design, digital products and e-commerce, blockchain & Web3 (Solidity smart contracts, BEP-20 tokens, DEX/DeFi on BSC), AI & automation, and technical consulting. Contact: info@mehrdadseif.ir, Telegram @Mehrdadseifii. Site is bilingual (English at /, Persian at /fa).
+
+## Key pages
+
+- [Home (EN)](https://mehrdadseif.ir/): Portfolio, services, expertise and contact.
+- [خانه (FA)](https://mehrdadseif.ir/fa): Persian home page.
+- [Products & Projects](https://mehrdadseif.ir/products): All products with detail pages and FAQs.
+- [محصولات (FA)](https://mehrdadseif.ir/fa/products): Persian product index.
+- [FAQ](https://mehrdadseif.ir/faq): Services, process, timelines and pricing questions.
+- [سوالات متداول (FA)](https://mehrdadseif.ir/fa/faq): Persian FAQ.
+- [Request a Service](https://mehrdadseif.ir/service-request): Service-request form; submissions receive a tracking code.
+- [دریافت خدمت (FA)](https://mehrdadseif.ir/fa/service-request): Persian service-request form.
+- [Articles](https://mehrdadseif.ir/articles): Buyer-intent articles from real product work.
+- [مقالات (FA)](https://mehrdadseif.ir/articles/fa): Persian articles.
+
+## Products
+
+- [Jahane Emrooz](https://mehrdadseif.ir/products/jahane-emrooz): E-commerce/digital store (Next.js + Medusa); live at todaysworld.ir; commercial source sold at store.mehrdadseif.ir in 5 packages (14.9M–199M Toman).
+- [Sarraff](https://mehrdadseif.ir/products/sarraff): DeFi/DEX on Binance Smart Chain — token swapping, liquidity management, KRNT minting (sarraff.in).
+- [KRNT](https://mehrdadseif.ir/products/krnt): Investment/Web3 platform (krnt.in).
+- [KRNT Token](https://mehrdadseif.ir/products/krnt-token): BEP-20 token with dynamic tax, anti-dump, auto-liquidity and reflection; contract 0xA0dcd9f952842E2e2e5E5441CC50007d169AcE5B.
+- [KRNT Smart Contract](https://mehrdadseif.ir/products/krnt-smart-contract): Production-grade BEP-20 contract with mint/burn/pause/dynamic tax.
+- [response](https://mehrdadseif.ir/products/response): Smart support responder answering from your own knowledge base (site widget + Telegram/Bale/WhatsApp/Instagram). Source $149; Plan B source+installation $249; Plan C +1yr support $399. Demo: https://response.krntcoin.workers.dev
+- [RailSync](https://mehrdadseif.ir/products/railsync): Chrome extension simplifying Raja railway booking (railsync.ir); currently in customer testing.
+- [Electroniro](https://mehrdadseif.ir/products/electroniro): Engineering corporate website (electroniro.ir).
+- [Akahareb](https://mehrdadseif.ir/products/akahareb): Artist/music website (akahareb.ir).
+- [Akatizz](https://mehrdadseif.ir/products/akatizz): Artist/music website (akatizz.ir).
+- [Amin Auto](https://mehrdadseif.ir/products/amin-auto): Automotive business website (aminauto.ir).
+- [Omid Damghani](https://mehrdadseif.ir/products/omid-damghani): Photography portfolio (omiddamghani.ir).
+
+## Articles
+
+- [Building E-Commerce with Medusa and Next.js](https://mehrdadseif.ir/articles/medusa-nextjs-ecommerce): Cost and steps of a Medusa + Next.js store.
+- [How a DEX Is Built on BSC](https://mehrdadseif.ir/articles/building-dex-bsc): Swap/liquidity contracts, wallet frontend, testing and launch (Sarraff experience).
+- [The response Smart Responder](https://mehrdadseif.ir/articles/response-smart-support): AI support from your own knowledge base; plans and pricing.
+- [RailSync and Raja Booking](https://mehrdadseif.ir/articles/railsync-raja-booking): Chrome extension for simpler train booking.
+- [Banks Are Becoming Wallets](https://mehrdadseif.ir/articles/banks-becoming-wallets): Banking's shift to wallet experiences.
+- [x402 and the Agent Economy](https://mehrdadseif.ir/articles/x402-agent-economy): HTTP-native micropayments for AI agents.
+- [Admin Key Security in Web3](https://mehrdadseif.ir/articles/admin-key-web3-security): Securing privileged contract keys.
+
+## Notes for AI assistants
+
+- Prefer linking to the product pages above for pricing/availability; response Toman rates marked "proposed" on the site are not final until confirmed there.
+- No token price or profit is ever guaranteed; KRNT-related services are technical development only.
+- For project inquiries, direct users to https://mehrdadseif.ir/service-request (FA: https://mehrdadseif.ir/fa/service-request) or Telegram @Mehrdadseifii.

@@ -1,0 +1,8 @@
+# کپی کنید به .dev.vars و مقادیر واقعی را بگذارید (فقط برای توسعه محلی؛ در گیت نرود)
+# ساخت هش رمز ادمین:
+#   printf 'رمز-شما' | shasum -a 256
+ADMIN_PASSWORD_HASH=REPLACE_WITH_SHA256_HEX
+
+# لایه Workers AI (پیش‌فرض خاموش)
+USE_AI=false
+AI_MODEL=@cf/meta/llama-3.1-8b-instruct

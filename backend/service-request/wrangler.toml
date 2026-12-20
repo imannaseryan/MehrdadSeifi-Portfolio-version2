@@ -1,0 +1,32 @@
+# mehrdad-service-request — Cloudflare Worker
+# روی زون موجود mehrdadseif.ir سوار می‌شود: همه مسیرهای /api/* به این ورکر می‌رسند.
+# پنل ادمین: https://mehrdadseif.ir/api/admin
+# workers.dev هم فعال می‌ماند تا قبل از بستن روت‌ها بتوان تست کرد.
+
+name = "mehrdad-service-request"
+main = "worker.js"
+compatibility_date = "2024-11-01"
+workers_dev = true
+
+routes = [
+  { pattern = "mehrdadseif.ir/api/*", zone_name = "mehrdadseif.ir" },
+  { pattern = "www.mehrdadseif.ir/api/*", zone_name = "mehrdadseif.ir" },
+]
+
+# deploy.sh این دیتابیس را می‌سازد و database_id را جای REPLACE_ME می‌گذارد.
+[[d1_databases]]
+binding = "DB"
+database_name = "mehrdad-service-requests"
+database_id = "REPLACE_ME"
+
+[vars]
+RATE_LIMIT_PER_HOUR = "5"
+RESEND_FROM = "Mehrdad Seif <notify@mehrdadseif.ir>"
+
+# سکرت‌ها (با wrangler secret put تنظیم شوند؛ هرگز در این فایل نوشته نشوند):
+#   ADMIN_PASSWORD_HASH  — هش SHA-256 رمز ادمین (hex)
+#   IP_SALT              — رشته تصادفی برای هش IP
+#   TELEGRAM_BOT_TOKEN   — اختیاری (اعلان تلگرام)
+#   TELEGRAM_CHAT_ID     — اختیاری
+#   RESEND_API_KEY       — اختیاری (اعلان ایمیلی)
+#   NOTIFY_EMAIL         — اختیاری

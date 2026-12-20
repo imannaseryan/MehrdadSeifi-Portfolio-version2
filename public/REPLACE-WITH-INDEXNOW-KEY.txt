@@ -1,0 +1,17 @@
+INDEXNOW KEY FILE — PLACEHOLDER, DO NOT DEPLOY AS-IS
+
+How to activate IndexNow for mehrdadseif.ir:
+1. Generate a key (8–128 chars, letters/numbers/dashes). Example command:
+   openssl rand -hex 16
+   Or use the generator at https://www.bing.com/indexnow
+2. Rename THIS file to:  <your-key>.txt
+   (the file name must exactly equal the key, e.g. a1b2c3d4e5f6a7b8.txt)
+3. Replace the entire content of the renamed file with the key itself
+   (one line, nothing else).
+4. Deploy. Verify: https://mehrdadseif.ir/<your-key>.txt returns the key.
+5. Submit URLs after each deploy (see LAYOUT-PATCH.md §8 for the exact
+   request shape). Submit only new/changed URLs, not the whole sitemap
+   on every deploy.
+
+Until steps 1–4 are done, delete this placeholder from public/ so it is
+not published.

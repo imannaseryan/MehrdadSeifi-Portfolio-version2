@@ -1,0 +1,15 @@
+# کپی کنید به .dev.vars و مقادیر واقعی را بگذارید (فقط برای توسعه محلی؛ در گیت نرود)
+# ساخت هش رمز ادمین:
+#   printf 'رمز-شما' | shasum -a 256
+ADMIN_PASSWORD_HASH=REPLACE_WITH_SHA256_HEX
+IP_SALT=REPLACE_WITH_RANDOM_STRING
+RATE_LIMIT_PER_HOUR=5
+
+# اختیاری — اعلان تلگرام (ساده‌ترین مسیر اعلان)
+# TELEGRAM_BOT_TOKEN=
+# TELEGRAM_CHAT_ID=
+
+# اختیاری — اعلان ایمیلی با Resend
+# RESEND_API_KEY=
+# NOTIFY_EMAIL=
+# RESEND_FROM=Mehrdad Seif <notify@mehrdadseif.ir>

@@ -1,0 +1,187 @@
+/* service-request.css — Liquid Glass form styles for «دریافت خدمت».
+   Imported by components/ServiceRequestForm.tsx. Additive to globals.css;
+   uses the live teal (#00d7c4) + frosted-glass language. Mobile-first. */
+
+.sr-form-card {
+  border-radius: 24px;
+  padding: 26px;
+  max-width: 720px;
+  backdrop-filter: blur(20px) saturate(1.5);
+  -webkit-backdrop-filter: blur(20px) saturate(1.5);
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.06),
+    0 24px 60px rgba(0, 0, 0, 0.18);
+}
+
+.sr-form {
+  display: grid;
+  gap: 16px;
+}
+
+.sr-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 14px;
+}
+
+.sr-field {
+  display: grid;
+  gap: 7px;
+}
+
+.sr-field label {
+  font-size: 12px;
+  font-weight: 700;
+  color: #d7e6e8;
+}
+
+.sr-field .sr-optional {
+  font-weight: 400;
+  color: #8fa6ab;
+  font-size: 11px;
+}
+
+.sr-field input,
+.sr-field select,
+.sr-field textarea {
+  width: 100%;
+  border-radius: 14px;
+  border: 1px solid rgba(71, 159, 168, 0.35);
+  background: rgba(3, 18, 22, 0.55);
+  color: #f2fafa;
+  font-size: 13.5px;
+  padding: 12px 14px;
+  outline: none;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+  font-family: inherit;
+}
+
+.site[dir="rtl"] .sr-field input,
+.site[dir="rtl"] .sr-field select,
+.site[dir="rtl"] .sr-field textarea {
+  font-family: "YekanBakh", Arial, Helvetica, sans-serif;
+}
+
+.sr-field textarea {
+  min-height: 120px;
+  resize: vertical;
+  line-height: 1.8;
+}
+
+.sr-field input:focus,
+.sr-field select:focus,
+.sr-field textarea:focus {
+  border-color: #00d7c4;
+  box-shadow: 0 0 0 3px rgba(0, 215, 196, 0.18);
+}
+
+.sr-field input::placeholder,
+.sr-field textarea::placeholder {
+  color: #6e878c;
+}
+
+/* Honeypot: visually hidden, still in DOM for bots */
+.sr-honeypot {
+  position: absolute;
+  left: -9999px;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+}
+
+.sr-error {
+  border: 1px solid rgba(255, 107, 107, 0.45);
+  background: rgba(255, 107, 107, 0.1);
+  color: #ffc9c9;
+  border-radius: 14px;
+  padding: 12px 14px;
+  font-size: 12.5px;
+  line-height: 1.8;
+}
+
+.sr-success {
+  text-align: center;
+  padding: 10px 4px;
+}
+
+.sr-success h2 {
+  font-size: 22px;
+  margin: 0 0 10px;
+}
+
+.sr-success p {
+  font-size: 13px;
+  line-height: 1.95;
+  color: #b9cbce;
+  max-width: 520px;
+  margin: 0 auto 16px;
+}
+
+.sr-tracking {
+  display: inline-block;
+  font-size: 18px;
+  font-weight: 800;
+  letter-spacing: 1px;
+  color: #00d7c4;
+  border: 1px dashed rgba(0, 215, 196, 0.5);
+  border-radius: 14px;
+  padding: 10px 20px;
+  margin: 4px 0 16px;
+  direction: ltr;
+}
+
+.sr-submit {
+  justify-self: start;
+  border: none;
+  cursor: pointer;
+  min-width: 180px;
+  justify-content: center;
+}
+
+.sr-submit:disabled {
+  opacity: 0.55;
+  cursor: wait;
+}
+
+.sr-alt-contact {
+  font-size: 12px;
+  color: #8fa6ab;
+  line-height: 1.9;
+  margin-top: 18px;
+  max-width: 720px;
+}
+
+.sr-alt-contact a {
+  color: #00d7c4;
+}
+
+.site.light .sr-field label {
+  color: #22373c;
+}
+
+.site.light .sr-field input,
+.site.light .sr-field select,
+.site.light .sr-field textarea {
+  background: rgba(255, 255, 255, 0.75);
+  color: #12262b;
+  border-color: rgba(0, 80, 90, 0.25);
+}
+
+.site.light .sr-success p {
+  color: #46585c;
+}
+
+@media (max-width: 640px) {
+  .sr-row {
+    grid-template-columns: 1fr;
+  }
+
+  .sr-form-card {
+    padding: 20px;
+    border-radius: 20px;
+  }
+
+  .sr-submit {
+    width: 100%;
+  }
+}

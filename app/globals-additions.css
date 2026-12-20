@@ -1,0 +1,311 @@
+/* ─────────────────────────────────────────────────────────────────────────
+   globals-additions.css — additive styles for the new pages (articles, FAQ,
+   products, service-request). Import AFTER globals.css in app/layout.tsx:
+     import "./globals.css";
+     import "./globals-additions.css";
+   Respects the live dark glass / teal (#00d7c4) structure; Persian renders
+   in YekanBakh via the existing .site[dir="rtl"] rule. Mobile-first,
+   Liquid Glass surfaces (frosted, luminous borders, large corners).
+   ───────────────────────────────────────────────────────────────────────── */
+
+/* Page headings on server-rendered pages (home hero styles stay untouched) */
+.article-page h1,
+.product-page h1,
+.faq-page h1,
+.products-page h1,
+.articles-page h1,
+.service-request-page h1 {
+  font-size: clamp(28px, 5vw, 44px);
+  line-height: 1.15;
+  letter-spacing: -1px;
+  margin: 0 0 14px;
+  font-weight: 800;
+}
+
+.article-page .lead,
+.product-page .lead {
+  font-size: 16px;
+  line-height: 1.8;
+  color: #c7d8db;
+  max-width: 720px;
+}
+
+.tech-line {
+  color: #00bcae;
+  font-size: 12px;
+  margin: 6px 0 18px;
+}
+
+/* Article typography */
+.article-meta {
+  font-size: 11px;
+  color: #8fa6ab;
+  margin: 0 0 20px;
+}
+
+.article-summary {
+  border-radius: 20px;
+  padding: 20px 22px;
+  margin: 0 0 30px;
+  backdrop-filter: blur(18px) saturate(1.4);
+  -webkit-backdrop-filter: blur(18px) saturate(1.4);
+}
+
+.article-summary p {
+  font-size: 14px;
+  line-height: 1.95;
+  color: #eaf4f5;
+  margin: 0;
+  max-width: none;
+}
+
+.article-body {
+  max-width: 760px;
+}
+
+.article-body h2 {
+  font-size: 22px;
+  margin: 34px 0 12px;
+  letter-spacing: -0.5px;
+}
+
+.article-body p {
+  font-size: 14px;
+  line-height: 2;
+  color: #b9cbce;
+  margin: 0 0 14px;
+  max-width: none;
+}
+
+.site[dir="rtl"] .article-body p,
+.site[dir="rtl"] .article-summary p {
+  line-height: 2.1;
+}
+
+/* FAQ accordion */
+.faq-block {
+  margin-top: 40px;
+  max-width: 860px;
+}
+
+.faq-block > h2 {
+  font-size: 24px;
+  margin: 0 0 16px;
+}
+
+.faq-list {
+  display: grid;
+  gap: 10px;
+}
+
+.faq-item {
+  border-radius: 16px;
+  padding: 4px 18px;
+  backdrop-filter: blur(14px) saturate(1.3);
+  -webkit-backdrop-filter: blur(14px) saturate(1.3);
+}
+
+.faq-item summary {
+  cursor: pointer;
+  font-size: 13.5px;
+  font-weight: 700;
+  color: #eef7f7;
+  padding: 14px 0;
+  list-style: none;
+}
+
+.faq-item summary::-webkit-details-marker {
+  display: none;
+}
+
+.faq-item summary::after {
+  content: "+";
+  float: inline-end;
+  color: #00d7c4;
+  font-size: 16px;
+  line-height: 1;
+}
+
+.faq-item[open] summary::after {
+  content: "–";
+}
+
+.faq-item p {
+  font-size: 12.5px;
+  line-height: 1.95;
+  color: #a9bfc3;
+  margin: 0 0 16px;
+  max-width: none;
+}
+
+/* CTA + related */
+.cta-block {
+  border-radius: 22px;
+  padding: 24px;
+  margin-top: 36px;
+  backdrop-filter: blur(18px) saturate(1.4);
+  -webkit-backdrop-filter: blur(18px) saturate(1.4);
+}
+
+.cta-block p {
+  font-size: 14px;
+  color: #eaf4f5;
+  margin: 0 0 6px;
+  max-width: none;
+}
+
+.related-links {
+  margin-top: 36px;
+}
+
+.related-links h2 {
+  font-size: 20px;
+  margin: 0 0 12px;
+}
+
+.related-links ul {
+  margin: 0;
+  padding-inline-start: 18px;
+  display: grid;
+  gap: 8px;
+}
+
+.related-links a {
+  color: #00d7c4;
+  font-size: 13px;
+}
+
+.related-links a:hover {
+  text-decoration: underline;
+}
+
+/* Products */
+.product-grid-2 {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 14px;
+  margin: 26px 0;
+}
+
+.product-grid-2 .card {
+  min-height: 0;
+}
+
+.product-grid-2 h2,
+.capabilities h2,
+.commercial-note h2 {
+  font-size: 17px;
+  margin: 0 0 10px;
+}
+
+.product-grid-2 p,
+.commercial-note p {
+  font-size: 12.5px;
+  line-height: 1.95;
+  color: #a9bfc3;
+  margin: 0;
+  max-width: none;
+}
+
+.capabilities ul {
+  margin: 0;
+  padding-inline-start: 18px;
+  display: grid;
+  gap: 8px;
+  max-width: 760px;
+}
+
+.capabilities li {
+  font-size: 13px;
+  line-height: 1.8;
+  color: #c7d8db;
+}
+
+.commercial-note {
+  border-radius: 20px;
+  padding: 22px;
+  margin-top: 26px;
+  backdrop-filter: blur(18px) saturate(1.4);
+  -webkit-backdrop-filter: blur(18px) saturate(1.4);
+}
+
+.products-list,
+.articles-list {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 14px;
+  margin-top: 24px;
+}
+
+.products-list .card,
+.articles-list .card {
+  min-height: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.products-list .card p,
+.articles-list .card p {
+  font-size: 11.5px;
+  line-height: 1.8;
+}
+
+.products-list .card .text-link,
+.articles-list .card .text-link {
+  margin-top: auto;
+}
+
+.badge-new {
+  display: inline-block;
+  font-size: 10px;
+  color: #00100e;
+  background: #06d0bf;
+  border-radius: 999px;
+  padding: 2px 9px;
+  font-weight: 700;
+  align-self: flex-start;
+}
+
+/* Light-mode parity for new surfaces */
+.site.light .article-summary p,
+.site.light .cta-block p,
+.site.light .faq-item summary {
+  color: #12262b;
+}
+
+.site.light .article-body p,
+.site.light .faq-item p,
+.site.light .product-grid-2 p,
+.site.light .commercial-note p {
+  color: #46585c;
+}
+
+.site.light .article-page .lead,
+.site.light .product-page .lead,
+.site.light .capabilities li {
+  color: #2c4044;
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+  .products-list,
+  .articles-list {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .product-grid-2 {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 560px) {
+  .products-list,
+  .articles-list {
+    grid-template-columns: 1fr;
+  }
+
+  .article-body h2 {
+    font-size: 19px;
+  }
+}

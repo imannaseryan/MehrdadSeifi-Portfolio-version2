@@ -1,0 +1,30 @@
+# mehrdad-response — Cloudflare Worker
+# دامنه اختصاصی: https://response.mehrdadseif.ir (ویجت: /widget.js)
+# workers.dev هم فعال می‌ماند تا قبل از بستن دامنه بتوان تست کرد.
+
+name = "mehrdad-response"
+main = "worker.js"
+compatibility_date = "2024-11-01"
+workers_dev = true
+
+routes = [
+  { pattern = "response.mehrdadseif.ir", custom_domain = true },
+]
+
+# deploy.sh این دیتابیس را می‌سازد و database_id را جای REPLACE_ME می‌گذارد.
+[[d1_databases]]
+binding = "DB"
+database_name = "mehrdad-response"
+database_id = "REPLACE_ME"
+
+[vars]
+# لایه بازنویسی با Workers AI — پیش‌فرض خاموش؛ پاسخ‌ها همیشه از پایگاه دانش می‌آیند.
+USE_AI = "false"
+AI_MODEL = "@cf/meta/llama-3.1-8b-instruct"
+
+# اگر USE_AI=true شد، این بایندینگ را از کامنت دربیاورید (پلن رایگان سهمیه روزانه دارد):
+# [ai]
+# binding = "AI"
+
+# سکرت‌ها (با wrangler secret put تنظیم شوند):
+#   ADMIN_PASSWORD_HASH  — هش SHA-256 رمز ادمین (hex)
